@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>الوجبات - مطعم الوجبات الشهية</title>
+
+    <link rel="stylesheet" href="stayle.css">
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header-page">
+
+            <h1 class="name">قائمة الوجبات المتوفرة</h1>
+
+        </header>
+
+
+
+        <table class="table meals-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>الرمز</th>
+
+                    <th>الوجبة</th>
+
+                    <th>السعر</th>
+
+                    <th>إظهار التفاصيل</th>
+
+                    <th>اختيار</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="mealsBody">
+
+                <!-- وجبة 1 -->
+
+                <tr>
+
+                    <td>SF-001</td>
+
+                    <td>وجبة سمك بوري مشوي لشخصين</td>
+                    
+
+                    <td><span class="price">110000</span> ل.س</td>
+
+                    <td><input type="checkbox" class="detail-trigger"></td>
+                    
+
+                    <td><input type="checkbox" class="meal-select" value="110000" data-name="سمك بوري"></td>
+
+                </tr>
+
+                <tr class="details-row" style="display: none;">
+
+                    <td colspan="5">
+
+                        <div class="meal-details">
+
+                            <p><strong>المطبخ:</strong> المصري | <strong>التصنيف:</strong> مأكولات بحرية</p>
+
+                            <p><strong>المكونات:</strong> 4 سمكات بوري، أوريجانو، ملح، فلفل، زيت زيتون، ثوم، طماطم، ليمون.</p>
+                            <img src="img/1.jfif" class="meal-image-detail" alt="وجبة">
+                        </div>
+
+                    </td>
+
+                </tr>
+
+                <!-- وجبة 2 -->
+
+                <tr>
+
+                    <td>SF-002</td>
+
+                    <td>وجبة دجاج مشوي مع الأرز</td>
+
+                    <td><span class="price">85000</span> ل.س</td>
+
+                    <td><input type="checkbox" class="detail-trigger"></td>
+
+                    <td><input type="checkbox" class="meal-select" value="85000" data-name="دجاج مشوي"></td>
+
+                </tr>
+
+                <tr class="details-row" style="display: none;">
+
+                    <td colspan="5">
+
+                        <div class="meal-details">
+
+                            <p><strong>المطبخ:</strong> شرقي | <strong>التصنيف:</strong> مشويات</p>
+
+                            <p><strong>المكونات:</strong> نصف دجاجة، أرز بسمتي، بهارات شرقية، سلطة، ثومية.</p>
+                            <img src="img/2.jfif" class="meal-image-detail" alt="وجبة">
+                        </div>
+
+                    </td>
+
+                </tr>
+
+                <!-- وجبة 3 -->
+
+                <tr>
+
+                    <td>SF-003</td>
+
+                    <td>برغر لحم دبل تشيز</td>
+
+                    <td><span class="price">45000</span> ل.س</td>
+
+                    <td><input type="checkbox" class="detail-trigger"></td>
+
+                    <td><input type="checkbox" class="meal-select" value="45000" data-name="برغر دبل"></td>
+
+                </tr>
+
+                <tr class="details-row" style="display: none;">
+
+                    <td colspan="5">
+
+                        <div class="meal-details">
+
+                            <p><strong>المطبخ:</strong> غربي | <strong>التصنيف:</strong> وجبات سريعة</p>
+
+                            <p><strong>المكونات:</strong> قطعتين لحم بقر، جبنة شيدر، خس، طماطم، صوص خاص.</p>
+                            <img src="img/3.jfif" class="meal-image-detail" alt="وجبة">
+                        </div>
+
+                    </td>
+
+                </tr>
+
+                <!-- وجبة 4 -->
+
+                <tr>
+
+                    <td>SF-004</td>
+
+                    <td>بيتزا مارغريتا حجم كبير</td>
+
+                    <td><span class="price">60000</span> ل.س</td>
+
+                    <td><input type="checkbox" class="detail-trigger"></td>
+
+                    <td><input type="checkbox" class="meal-select" value="60000" data-name="بيتزا مارغريتا"></td>
+
+                </tr>
+
+                <tr class="details-row" style="display: none;">
+
+                    <td colspan="5">
+
+                        <div class="meal-details">
+
+                            <p><strong>المطبخ:</strong> إيطالي | <strong>التصنيف:</strong> معجنات</p>
+
+                            <p><strong>المكونات:</strong> عجينة، صلصة طماطم، جبنة موزاريلا، ريحان.</p>
+                            <img src="img/4.jfif" class="meal-image-detail" alt="وجبة">
+                        </div>
+
+                    </td>
+
+                </tr>
+
+                <!-- وجبة 5 -->
+
+                <tr>
+
+                    <td>SF-005</td>
+
+                    <td>ستيك لحم بصلصة الفطر</td>
+
+                    <td><span class="price">150000</span> ل.س</td>
+
+                    <td><input type="checkbox" class="detail-trigger"></td>
+
+                    <td><input type="checkbox" class="meal-select" value="150000" data-name="ستيك فطر"></td>
+
+                </tr>
+
+                <tr class="details-row" style="display: none;">
+
+                    <td colspan="5">
+
+                        <div class="meal-details">
+
+                            <p><strong>المطبخ:</strong> فرنسي | <strong>التصنيف:</strong> لحوم</p>
+
+                            <p><strong>المكونات:</strong> قطعة فيليه، فطر طازج، كريمة طبخ، بطاطا مهروسة.</p>
+                            <img src="img/5.jfif" class="meal-image-detail" alt="وجبة">
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+
+
+        <button id="btnContinue" class="btn btn-primary">متابعة</button>
+
+
+
+        <!-- نموذج الطلب - يظهر عند الضغط على متابعة -->
+
+        <div id="orderFormContainer" style="display: none; margin-top: 30px;">
+
+            <hr>
+
+            <h3>معلومات مقدم الطلب</h3>
+
+            <form id="orderForm">
+
+                <div class="form-group">
+
+                    <label>الاسم الكامل (أحرف إنجليزية فقط وفراغ واحد):</label>
+
+                    <input type="text" id="fullName" placeholder="Ex: Ahmad Ali">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>رقم الحساب المصرفي (6 خانات - إجباري):</label>
+
+                    <input type="text" id="bankAccount" required placeholder="012345">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>تاريخ الطلب (dd-mm-yyyy):</label>
+
+                    <input type="text" id="orderDate" placeholder="31-12-2024">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>رقم الموبايل (MTN/Syriatel):</label>
+
+                    <input type="text" id="mobile" placeholder="0933123456">
+
+                </div>
+
+                <button type="submit" class="btn btn-primary">إرسال</button>
+
+            </form>
+
+        </div>
+
+
+
+        <!-- نافذة النتائج (Modal) -->
+
+        <div id="resultModal" class="modal">
+
+            <div class="modal-content">
+
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+
+                <h2>تفاصيل الفاتورة</h2>
+
+                <div id="billDetails"></div>
+
+            </div>
+
+        </div>
+
+
+
+        <nav class="nav-buttons">
+
+            <button onclick="goToPage('home.html')" class="btn">رجوع</button>
+
+        </nav>
+
+    </div>
+
+    <script src="myFunctions.js"></script>
+
+</body>
+
+</html>
